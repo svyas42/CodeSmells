@@ -1,0 +1,1062 @@
+
+=== run_remaining_v2.py started, 22 IDs to process ===
+
+--- id=1 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 1 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=8 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 8 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=9 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 9 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=23 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 23 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=28 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 28 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=51 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 51 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=62 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 62 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=72 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 72 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=76 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 76 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=77 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 77 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=101 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 101 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=138 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 138 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=141 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 141 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=168 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 168 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=176 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 176 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=178 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 178 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=201 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 201 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=202 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 202 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=203 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 203 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=262 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 262 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=268 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 268 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+--- id=285 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 285 --blind-version v2
+STDERR (tail):
+Traceback (most recent call last):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 694, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 688, in main
+    run_blind(args.id, args.exp, args.blind_version)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 323, in blind_rederive
+    import openai
+ModuleNotFoundError: No module named 'openai'
+
+=== run_remaining_v2.py started, 22 IDs to process ===
+
+--- id=1 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 1 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=8 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 8 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=9 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 9 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=23 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 23 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=28 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 28 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=51 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 51 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=62 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 62 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=72 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 72 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=76 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 76 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=77 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 77 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=101 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 101 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=138 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 138 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=141 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 141 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=168 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 168 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=176 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 176 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=178 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 178 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=201 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 201 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=202 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 202 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=203 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 203 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=262 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 262 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=268 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 268 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+--- id=285 (FAILED (exit 1)) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 285 --blind-version v2
+STDERR (tail):
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 615, in run_blind
+    result = blind_rederive(iid, exp_number, row["ruleKey"], row["ruleName"], blind_version)
+  File "/Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/self_critique.py", line 332, in blind_rederive
+    response = openai.ChatCompletion.create(
+        model=MODEL,
+        temperature=0,
+        messages=[{"role": "user", "content": prompt}],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/openai/lib/_old_api.py", line 39, in __call__
+    raise APIRemovedInV1(symbol=self._symbol)
+openai.lib._old_api.APIRemovedInV1: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+
+=== run_remaining_v2.py started, 22 IDs to process ===
+
+--- id=1 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 1 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 45 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 8/12
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 2/2
+Control set: blind re-derivation got a previously-correct warning wrong: 6/10
+
+--- id=8 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 8 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 46 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 8/13
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 2/2
+Control set: blind re-derivation got a previously-correct warning wrong: 6/11
+
+--- id=9 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 9 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 47 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 8/14
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 2/2
+Control set: blind re-derivation got a previously-correct warning wrong: 6/12
+
+--- id=23 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 23 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 48 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 9/15
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 2/2
+Control set: blind re-derivation got a previously-correct warning wrong: 7/13
+
+--- id=28 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 28 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 49 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 9/16
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 2/2
+Control set: blind re-derivation got a previously-correct warning wrong: 7/14
+
+--- id=51 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 51 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 50 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 9/17
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 2/2
+Control set: blind re-derivation got a previously-correct warning wrong: 7/15
+
+--- id=62 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 62 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 51 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 10/18
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 3/3
+Control set: blind re-derivation got a previously-correct warning wrong: 7/15
+
+--- id=72 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 72 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 52 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 10/19
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 3/3
+Control set: blind re-derivation got a previously-correct warning wrong: 7/16
+
+--- id=76 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 76 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 53 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 10/20
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 3/3
+Control set: blind re-derivation got a previously-correct warning wrong: 7/17
+
+--- id=77 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 77 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 54 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 10/21
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 3/3
+Control set: blind re-derivation got a previously-correct warning wrong: 7/18
+
+--- id=101 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 101 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 55 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 10/22
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 3/3
+Control set: blind re-derivation got a previously-correct warning wrong: 7/19
+
+--- id=138 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 138 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 56 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 10/23
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 3/4
+Control set: blind re-derivation got a previously-correct warning wrong: 7/19
+
+--- id=141 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 141 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 57 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 11/24
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 4/5
+Control set: blind re-derivation got a previously-correct warning wrong: 7/19
+
+--- id=168 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 168 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 58 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 12/25
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 4/5
+Control set: blind re-derivation got a previously-correct warning wrong: 8/20
+
+--- id=176 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 176 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 59 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 12/26
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 4/5
+Control set: blind re-derivation got a previously-correct warning wrong: 8/21
+
+--- id=178 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 178 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 60 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 12/27
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 4/6
+Control set: blind re-derivation got a previously-correct warning wrong: 8/21
+
+--- id=201 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 201 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 61 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 13/28
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 5/7
+Control set: blind re-derivation got a previously-correct warning wrong: 8/21
+
+--- id=202 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 202 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 62 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 14/29
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 6/8
+Control set: blind re-derivation got a previously-correct warning wrong: 8/21
+
+--- id=203 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 203 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 63 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 14/30
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 6/8
+Control set: blind re-derivation got a previously-correct warning wrong: 8/22
+
+--- id=262 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 262 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 64 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 15/31
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 7/9
+Control set: blind re-derivation got a previously-correct warning wrong: 8/22
+
+--- id=268 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 268 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 65 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 16/32
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 8/10
+Control set: blind re-derivation got a previously-correct warning wrong: 8/22
+
+--- id=285 (OK) ---
+CMD: python3 self_critique.py --mode blind_rederive --id 285 --blind-version v2
+STDOUT (tail):
+Wrote 1 new/updated row(s); 66 total rows now in /Users/ishwaryagandamsetty/TAI4SE-CodeSmells/team_shared/self_validation/blind_rederivation_results.csv [blind_version=v2]
+Disagreements with original verdict: 16/33
+Hallucination set: blind re-derivation independently reached the true label where the original was wrong: 8/11
+Control set: blind re-derivation got a previously-correct warning wrong: 8/22
