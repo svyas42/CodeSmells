@@ -1,0 +1,12 @@
+{
+    "budget_control": {
+        "name": "FULL-TRACK",
+        "params": {
+            "#fixes": 4
+        }
+    },
+    "repetition_handling": "RESTRICT",
+    "classification_cycles_limit": 20,
+    "fix_cycles_limit": 40,
+    "prioritize_write_fix_cycle_threshold": 5
+}

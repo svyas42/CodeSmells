@@ -1,0 +1,12 @@
+{
+    "formulate_plan": ["plan"],
+    "read_range":["file_path", "start_line", "end_line"],
+    "read_sonarqube_docu": ["rule_key"],
+    "find_definition": ["file_path", "symbol", "symbol_line"],
+    "find_references": ["file_path", "symbol", "symbol_line"],
+    "search_for_patterns": ["patterns", "include"],
+    "write_fix":["changes_dicts"],
+    "goals_accomplished": ["reason"],
+    "answer_question":["answer"],
+    "give_final_verdict": ["verdict", "reason"]
+}

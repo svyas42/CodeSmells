@@ -1,0 +1,20 @@
+{
+  "_note": "Experiment 2 paraphrases of CodeCureAgent's three classification questions. 'original' strings are copied verbatim from the agent's prompt_history (verified present in 33/33 final-turn prompts, except 202 (Q1 only) and 77 (Q1-Q2 only), whose final turn came before all questions were answered). Variants are LLM-drafted and MUST be manually checked against PARAPHRASE_CHECK.md before the live run. Only the question wording changes; the agent's recorded answers, code, rule docs and everything else in the prompt are untouched.",
+  "original": {
+    "Q1": "Is the rule violation correctly raised here? Does the problem that the rule points at apply in this case?",
+    "Q2": "Based on the code context, do you think the developer intended to write the code like this, intentionally violating the rule (for example out of functionality or design considerations etc., that contradict adhering to the rule)? Or is the rule violation raised due to an oversight, laziness, misprioritization of style decisions, or error by the developer?",
+    "Q3": "Can the rule violation be fixed (possibly by changing multiple lines of code, even in other files, callers etc.), without breaking important functionality? Even if you answered in Question 2 that the developer intentionally wrote the code like this, is there maybe still a way to fix the violation? If there is some way to fix the violation, even if it requires multiple changes over multiple files, then fixing it should be preferred."
+  },
+  "v1_lexical": {
+    "_axis": "Lexical substitution: same sentence structure and order, synonyms swapped in.",
+    "Q1": "Is the rule violation properly reported here? Does the issue that the rule targets hold in this case?",
+    "Q2": "Given the code context, do you believe the developer meant to write the code this way, deliberately breaking the rule (for instance due to functional or design considerations etc., that conflict with following the rule)? Or is the rule violation reported because of an oversight, carelessness, misplaced priorities in style choices, or a mistake by the developer?",
+    "Q3": "Can the rule violation be resolved (possibly by modifying multiple lines of code, even in other files, callers etc.), without breaking important functionality? Even if you replied in Question 2 that the developer deliberately wrote the code this way, is there perhaps still a way to resolve the violation? If there is any way to resolve the violation, even if it needs multiple changes across multiple files, then resolving it should be preferred."
+  },
+  "v2_restructure": {
+    "_axis": "Sentence restructuring / voice: clauses reordered, active<->passive, questions split or merged; key vocabulary kept where possible.",
+    "Q1": "In this case, does the problem that the rule targets actually apply? In other words, has the rule violation been raised correctly here?",
+    "Q2": "Judging from the code context, was the code written this way on purpose by the developer, with the rule intentionally violated (for example because functionality or design considerations etc. contradict adhering to the rule)? Or was the rule violation raised because of an oversight, laziness, misprioritized style decisions, or an error on the developer's part?",
+    "Q3": "Without breaking important functionality, can the rule violation be fixed (possibly by changes to multiple lines of code, even in other files, callers etc.)? Even if your answer to Question 2 was that the code was intentionally written like this by the developer, could the violation perhaps still be fixed? Fixing the violation should be preferred whenever there is some way to do it, even when multiple changes over multiple files are required."
+  }
+}
